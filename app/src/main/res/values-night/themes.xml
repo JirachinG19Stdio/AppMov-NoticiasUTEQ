@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NoticiasUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_verde</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/uteq_verde_claro</item>
+        <item name="colorSecondary">@color/uteq_dorado</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="colorSurface">@color/white</item>
+    </style>
+
+    <style name="Theme.NoticiasUTEQ" parent="Base.Theme.NoticiasUTEQ" />
+</resources>
